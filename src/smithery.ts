@@ -1,5 +1,5 @@
-import { server } from './mcp.js';
+import { createServer } from './mcp.js';
 
-export default function createServer() {
-  return server.server;
+export default function createSmitheryServer() {
+  return createServer().server;
 }
