@@ -1,5 +1,5 @@
-dist
-node_modules
-.npmrc
-.env
-.DS_Store
+node_modules/
+.wrangler/
+.dev.vars
+dist/
+*.log
